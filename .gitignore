@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Data dan hasil latih tidak masuk git. Set uji dan kalibrasi memuat pertanyaan
+# mahasiswa sungguhan; checkpoint ±650 MB.
+dataset/
+hasil/
+model/
+*.tgz
+*.zip
